@@ -2,5 +2,5 @@
 
 .DS_Store
 
-opencode
+# symlink to nvim so ghostty can open it as default editor
 nvim
