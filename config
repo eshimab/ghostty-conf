@@ -1,0 +1,67 @@
+# This is the configuration file for Ghostty.
+# vim: ts=2 sts=2 sw=2 et
+
+# Run `ghostty +show-config --default --docs` to view a list of
+# all available config options and their default values.
+# Additionally, each config option is also explained in detail
+# on Ghostty's website, at https://ghostty.org/docs/config.
+
+# Config syntax crash course
+# ===============================================================
+  # # The config file consists of simple key-value pairs,
+  # # separated by equals signs.
+  #
+  # # Spacing around the equals sign does not matter.
+  # # All of these are identical:
+  # key=value
+  # key= value
+  # key =value
+  # key = value
+  #
+  # # Comments
+  # # Any line beginning with a # is a comment. It's not possible to put
+  # # a comment after a config option, since it would be interpreted as a
+  # # part of the value. For example, this will have a value of "#123abc":
+  #
+  # # Empty values are used to reset config keys to default.
+  # key =
+  #
+  # # Some config options have unique syntaxes for their value,
+  # # which is explained in the docs for that config option.
+  # # Just for example:
+  # resize-overlay-duration = 4s 200ms
+
+
+# Fonts
+# ==============================================================
+font-family = AtkynsonMono NFM
+font-size = 13
+
+# Theme
+# =============================================================
+theme = TokyoNight Moon
+# background = #000000
+
+# Keybinds
+# ===============================================================
+# Split Windows
+# Create Window Splits
+keybind=super+ctrl+j=new_split:down
+keybind=super+ctrl+h=new_split:left
+keybind=super+ctrl+k=new_split:up
+keybind=super+ctrl+l=new_split:right
+# Move to window splits
+keybind=super+alt+h=goto_split:left
+keybind=super+alt+j=goto_split:down
+keybind=super+alt+k=goto_split:up
+keybind=super+alt+l=goto_split:right
+# Focus window splite
+unfocused-split-fill = #030303
+
+# Tabs
+keybind=super+alt+ctrl+j=previous_tab
+keybind=super+alt+ctrl+l=next_tab
+
+# Misc
+# =============================================================
+click-repeat-interval = 499
