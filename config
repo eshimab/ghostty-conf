@@ -45,14 +45,18 @@ theme = TokyoNight Moon
 # Other Styling
 # =============================================================
 split-divider-color = #63849E
+# change color of split windows not focused
+# unfocused-split-fill = #020202
+unfocused-split-fill = #010101
+
 
 
 # Keybinds
 # ===============================================================
 # Split Windows
 # Create Window Splits
-keybind=super+ctrl+j=new_split:down
 keybind=super+ctrl+h=new_split:left
+keybind=super+ctrl+j=new_split:down
 keybind=super+ctrl+k=new_split:up
 keybind=super+ctrl+l=new_split:right
 # Move to window splits
@@ -60,13 +64,15 @@ keybind=super+alt+h=goto_split:left
 keybind=super+alt+j=goto_split:down
 keybind=super+alt+k=goto_split:up
 keybind=super+alt+l=goto_split:right
-# Focus window splite
-unfocused-split-fill = #030303
 
 # Tabs
-keybind=super+alt+ctrl+j=previous_tab
+keybind=super+alt+ctrl+h=previous_tab
 keybind=super+alt+ctrl+l=next_tab
 
 # Misc
 # =============================================================
 click-repeat-interval = 499
+
+theme = Gruvbox Material
+
+

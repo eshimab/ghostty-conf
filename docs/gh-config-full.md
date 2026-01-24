@@ -1,3 +1,45 @@
+
+## Ghosty configuration options
+
+to get all config options *with* documentation
+```
+ghostty +show-config --default --docs
+```
+to filter the results, and look directly for config keywords
+```bash
+ghostty +show-config --default | grep "color"
+# returns
+cursor-color =
+split-divider-color =
+window-padding-color = background
+window-colorspace = srgb
+osc-color-report-format = 16-bit
+macos-icon-ghost-color =
+macos-icon-screen-color =
+bold-color =
+```
+
+if looking for keybindings, you can list and filter them with
+```bash
+ghostty +list-keybinds | grep "goto_split"
+# returns
+
+keybind = super+bracket_left=goto_split:previous
+keybind = super+bracket_right=goto_split:next
+keybind = super+alt+arrow_up=goto_split:up
+keybind = super+alt+h=goto_split:left
+keybind = super+alt+k=goto_split:up
+keybind = super+alt+arrow_right=goto_split:right
+keybind = super+alt+arrow_left=goto_split:left
+keybind = super+alt+j=goto_split:down
+keybind = super+alt+arrow_down=goto_split:down
+keybind = super+alt+l=goto_split:right
+```
+
+
+```bash
+
+ghostty +show-config --default --docs
 # The font families to use.
 # 
 # You can generate the list of valid values using the CLI:
@@ -3528,4 +3570,4 @@ auto-update =
 # 
 # This only works on macOS since only macOS has an auto-update feature.
 auto-update-channel = 
-
+```
